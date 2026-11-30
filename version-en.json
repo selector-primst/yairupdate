@@ -1,14 +1,15 @@
 {
-  "pageVersion": "1.9.12",
-  "apkVersion": "1.9.12",
-  "cfgVersion": "1.9.12",
-  "apkUrl": "https://selector-primst.github.io/yairupdate/SelectorPrimst_EN_v1.9.12.apk",
-  "releaseDate": "2026-11-24",
+  "pageVersion": "1.9.13",
+  "apkVersion": "1.9.13",
+  "cfgVersion": "1796018790557",
+  "apkUrl": "https://selector-primst.github.io/yairupdate/SelectorPrimst_EN_v1.9.13.apk",
+  "releaseDate": "2026-11-30",
   "changelog": [
-    "All editions unified to version 1.9.12 (page, config, packing module and update manifest)",
-    "English edition supports in-page EN / Chinese switching",
-    "Report export refinements: summary row fits at zoom, no duplicated values, unified column widths and row heights",
-    "Packing calculator loads on demand; all five tabs available in the Chinese edition"
+    "Program / page / packing footer versions unified to 1.9.13; packing calculator shows the same version as the cold room calculator",
+    "Config tool header no longer shows a \"Config vX\" badge; only \"Program\" and \"Tool\" version numbers remain",
+    "Three independent version schemes: program 1.9.x, tool 1.x (1.3 now), local config files 2.x (starting at 2.0 to avoid clashing with the historical 1.9.13, which would break hot updates)",
+    "Fixed the recommended single-batch intake in both the Chinese and bilingual editions: it now refreshes immediately when goods or related values change, no page reload needed",
+    "Full rebuild and regression after source changes: language switching, packing calculator, config injection and Excel export all verified"
   ],
   "note": "PRIMST Cold Room Cooling Load Calculator - English edition. pageVersion triggers live page update; apkVersion/apkUrl trigger the APK update prompt."
 }
