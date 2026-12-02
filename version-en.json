@@ -3,7 +3,7 @@
   "apkVersion": "1.9.13",
   "cfgVersion": "1796018790557",
   "apkUrl": "https://selector-primst.github.io/yairupdate/SelectorPrimst_EN_v1.9.13.apk",
-  "releaseDate": "2026-11-30",
+  "releaseDate": "2026-12-01",
   "changelog": [
     "Program / page / packing footer versions unified to 1.9.13; packing calculator shows the same version as the cold room calculator",
     "Config tool header no longer shows a \"Config vX\" badge; only \"Program\" and \"Tool\" version numbers remain",
